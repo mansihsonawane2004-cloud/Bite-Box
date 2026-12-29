@@ -1,0 +1,470 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: "Poppins", sans-serif;
+}
+
+.hero
+{
+    width: 100%;
+    height: 450px;
+    background-image: url("images/home-hero.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.heading
+{
+    font-size: 60px;
+    color: white;
+    font-weight: bold;
+}
+
+.heading span
+{
+    color: orange;
+}
+
+.details
+{
+    color: white;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.content
+{
+    padding-top: 5%;
+    padding-left: 5%;
+}
+
+.buttons
+{
+    width: 40%;
+    display: flex;
+    gap: 5%;
+    margin-top: 20px;
+    height: 60px;
+}
+
+ .order,.explore
+{
+    width: 50%;
+    border-radius: 10px;
+    border: 2px solid white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: background-color 0.2s ease; 
+}
+
+ .order
+ {
+background-color: #FE5A00;
+    color: white;
+    
+ }
+
+ .explore
+ {
+    background-color: transparent;
+    color: white;
+ }
+
+ .explore:hover
+ {
+    background-color: white;
+    color: black;
+    transition: background-color 0.2s ease; 
+ }
+
+.order:hover
+  {
+background-color: #D32F2F;
+ transition: background-color 0.2s ease; 
+  }
+
+
+  header
+  {
+    width: 100%;
+    height: 75px;
+    background-color: black;
+
+  }
+
+.hero-navbar
+  {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+    color: white;
+    height: 100%;
+  }
+
+  .nav-logo img
+  {
+    height: 50px;
+  }
+  
+  .nav-items
+  {
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-items img
+  {
+    height: 20px;
+  }
+
+  .nav-items a
+  {
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .nav-items button
+  {
+    background-color: white;
+    color: black;
+    width: 125px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 3px solid gray;
+    padding: 10px;
+  }
+
+  .nav-items a:hover
+  {
+    color: #FD5A00;
+
+  }
+
+
+  .feature-header
+  {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bolder;
+    
+  }
+
+  .feature-divider
+  {
+    width: 100px;
+    height: 5px;
+    background-color: #FD5A00;
+    margin: 20px auto;
+  }
+
+  .feature-container
+  {
+     margin: 0 10%; 
+    margin-top: 50px;
+    display: flex;
+  
+    justify-content: space-between; 
+  }
+  .feature-container .col img
+  {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+  }
+
+  .feature-container .col
+  {
+    display: flex;
+    gap: 12px;
+    padding: 15px;
+    min-width: 0;
+    position: relative;
+    /* column-gap: 7%; */
+    align-items: center;
+    /* line-height:20px;
+    margin-right: 3%; */
+    
+  }
+
+  .feature-container .col p:first-child
+  {
+    font-weight: bolder;
+    font-size: 20px;
+  }
+
+  .feature-container .col:last-child
+  {
+    border-right: none;
+    
+  }
+
+  .popular-header
+  {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bolder;
+    
+  }
+
+.popular-divider
+{
+  width: 100px;
+    height: 5px;
+    background-color: #FD5A00;
+    margin: 30px auto;
+}
+
+.food-container
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 20PX;
+  padding: 40px 2%;
+}
+
+.food-card
+{
+  width: 100%;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.food-card:hover
+{
+  transform: translateY(-5px);
+}
+
+.food-card img
+{
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  display: block;
+}
+
+.food-card h3
+{
+  font-size: 18px;
+  color: #333;
+  padding: 12px;
+}
+
+.food-details 
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 15px 20px;
+}
+
+.food-details p:first-child
+{
+  color: #F5B301;
+  font-size: 23px;
+}
+
+.food-details p:nth-child(2)
+{
+  color: #8E746B;
+  font-size: 14px;
+}
+
+.food-details h3
+{
+  color: #F44336;
+  font-size: 20px
+}
+
+
+.offer-special
+{
+    background-image: url("images/offer-banner.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    margin: 40px 2%;
+    padding: 35px;
+    height: 290px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.offer-content
+{
+    width: 50%;
+}
+
+.offer-heading
+{
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.offer-heading h1
+{
+    font-size: 32px;
+    color: white;
+    margin: 0;
+}
+
+.offer-details
+{
+    font-size: 18px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Coupon Code */
+
+.coupon-code
+{
+    font-size: 18px;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.coupon-code strong
+{
+    color: #f5b942;
+    font-weight: bold;
+}
+
+.offer-buttons
+{
+    margin-top: 20px;
+}
+
+.offer-order
+{
+    background-color: #e94b36;
+    color: white;
+    padding: 17px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.offer-order:hover
+{
+    background-color: #D32F2F;
+}
+
+
+.customer-section
+{
+  background-color: #f8f9f5;
+  padding: 20px 5%;
+}
+
+.customer-heading
+{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.customer-heading h1
+{
+  font-size: 38px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.customer-heading hr
+{
+  width: 100px;
+  border: 3px solid coral;
+  margin: 10px auto;
+}
+
+.customer-container
+{
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.customer-card
+{
+  width: 33.33%;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.8);
+}
+
+.quote
+{
+  color: #d94b3d;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.review
+{
+  font-size: 17px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.customer-info
+{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.customer-info img
+{
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.customer-info h3
+{
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.rating
+{
+  color: #d6a34b;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px)
+{
+  .customer-container{
+    flex-wrap: wrap;
+  }  
+  .customer-card{
+    width: 100%;
+  }
+}
